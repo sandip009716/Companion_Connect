@@ -13,10 +13,10 @@ import {
 
 const Footer = () => {
   const socialLinks = [
-    { icon: <FaFacebook />, href: "#", name: "Facebook" },
-    { icon: <FaInstagram />, href: "#", name: "Instagram" },
-    { icon: <FaLinkedin />, href: "#", name: "LinkedIn" },
-    { icon: <FaTwitter />, href: "#", name: "Twitter" },
+    { icon: <FaFacebook />, href: "https://www.facebook.com/share/18kmaoWjRZ/", name: "Facebook" },
+    { icon: <FaInstagram />, href: "https://www.instagram.com/its_sandip.dev", name: "Instagram" },
+    { icon: <FaLinkedin />, href: "www.linkedin.com/in/sandip97", name: "LinkedIn" },
+    { icon: <FaTwitter />, href: "https://x.com/SandipKuma32117", name: "Twitter" },
   ];
 
   const legalLinks = [
